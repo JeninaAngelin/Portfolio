@@ -26,7 +26,15 @@ and Data Engineer interested in building data-driven and intelligent systems.
 This portfolio showcases my professional experience, technical skills,
 projects, research, and achievements.
 
-## ✨ Features
+## Acknowledgements
+
+This portfolio was initially developed using the open-source React portfolio
+project created by Soumyajit Behera (@soumyajit4419).
+
+The original project provided the initial portfolio structure and served as
+the foundation for this website.
+
+The current version has been customized and extended with my own:
 
 - 🏠 Personal introduction and landing page
 - 👩‍💻 About Me
@@ -37,6 +45,12 @@ projects, research, and achievements.
 - 📱 Responsive design
 - ✨ Interactive UI and animations
 - 🐙 GitHub integration
+
+A sincere thank you to Soumyajit Behera for making the original project
+available as a starting point for customization.
+
+Original project:
+https://github.com/soumyajit4419/Portfolio
 
 ## 🛠️ Built With
 
@@ -63,22 +77,16 @@ My background, technical skills, tools, and technologies.
 My professional experience and internships.
 
 ### Projects
-Selected projects covering areas such as:
-
-- Data Science
-- Machine Learning
-- Artificial Intelligence
-- Data Engineering
-- Web Development
+Descriptions of selected projects.
 
 ### Resume
-My current resume and professional profile.
+My current resume for downloading.
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 
-Make sure you have:
+Make sure you have the following installed:
 
 - Node.js
 - npm
@@ -89,5 +97,34 @@ Make sure you have:
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd portfolio
+git clone https://github.com/JeninaAngelin/Portfolio.git
+cd Personal-Portfolio
+```
+
+Install the dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm start
+```
+
+The application will run at:
+
+```text
+http://localhost:3000
+```
+
+### Production Build
+
+To create an optimized production build:
+
+```bash
+npm run build
+```
+
+The production-ready files will be generated in the `build/` directory.
