@@ -1,0 +1,39 @@
+import React, { useState } from "react";
+
+function ScrollButton() {
+  const [scrollText, setScrollText] = useState("Swipe down");
+
+  window.addEventListener("scroll", function () {
+    const scrollBtn = document.getElementById("scroll-btn");
+    if (window.scrollY > 100) {
+      scrollBtn.classList.add("scroll-top");
+      setScrollText("Swipe up");
+    } else {
+      scrollBtn.classList.remove("scroll-top");
+      setScrollText("Swipe down");
+    }
+  });
+
+  function scrollToTopOrBottom() {
+    const scrollBtn = document.getElementById("scroll-btn");
+    if (scrollBtn.classList.contains("scroll-top")) {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth",
+      });
+    } else {
+      window.scrollTo({
+        top: document.body.scrollHeight,
+        behavior: "smooth",
+      });
+    }
+  }
+
+  return (
+    <button id="scroll-btn" onClick={scrollToTopOrBottom}>
+      <span id="scroll-text">{scrollText}</span>
+    </button>
+  );
+}
+
+export default ScrollButton;

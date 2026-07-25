@@ -1,0 +1,39 @@
+.project-section {
+    padding-top: 50px; /* Adjust as needed */
+    background-color: #f0f0f0; /* Adjust the background color */
+  }
+  
+  .project-heading {
+    color: #c770f0; /* Set the heading color */
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .project-heading strong {
+    color: #c770f0; /* Set the color of the strong tag within the heading */
+  }
+  
+  .project-subheading {
+    color: white; /* Set the color of the subheading */
+    text-align: center;
+  }
+  
+  /* CSS */
+.project-section p {
+    color: white; /* Set the text color to white */
+  }
+  
+  .chrono-card {
+    background-color: #f9f9f9; /* Set the background color of the cards */
+    color: #8A2BE2; /* Set the text color of the cards */
+    border-color: #ccc; /* Set the border color of the cards */
+  }
+  .chrono-card-title {
+  color: rgb(138, 43, 226); /* Violet */
+}
+
+
+  .chrono-card-subtitle {
+    color: #8A2BE2;/* Set the color of the card titles and subtitles */
+  }
+  
