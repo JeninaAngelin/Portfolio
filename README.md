@@ -1,76 +1,93 @@
-<h2 align="center">
-  Portfolio Website - v2.0<br/>
-  <a href="https://soumyajit.vercel.app/" target="_blank">soumyajit.tech</a>
-</h2>
-<div align="center">
-  <img alt="Demo" src="./Images/readme-img1.png" />
-</div>
+# Jenina Angelin — Personal Portfolio
 
-<br/>
+<p align="center">
+  <img src="./Images/readme-img.png" alt="Jenina Angelin Portfolio" />
+</p>
 
-<center>
+<p align="center">
+  <b>AI & Data Science | Data Engineering | Machine Learning</b>
+</p>
 
-[![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)](https://forthebadge.com) &nbsp;
-[![forthebadge](https://forthebadge.com/images/badges/made-with-javascript.svg)](https://forthebadge.com) &nbsp;
-[![forthebadge](https://forthebadge.com/images/badges/open-source.svg)](https://forthebadge.com) &nbsp;
-![GitHub Repo stars](https://img.shields.io/github/stars/soumyajit4419/Portfolio?color=red&logo=github&style=for-the-badge) &nbsp;
-![GitHub forks](https://img.shields.io/github/forks/soumyajit4419/Portfolio?color=red&logo=github&style=for-the-badge)
+<p align="center">
+  <a href="YOUR_LIVE_WEBSITE_URL">🌐 Live Portfolio</a>
+  ·
+  <a href="YOUR_LINKEDIN_URL">LinkedIn</a>
+  ·
+  <a href="YOUR_GITHUB_URL">GitHub</a>
+</p>
 
-</center>
+---
 
-<h3 align="center">
-    🔹
-    <a href="https://github.com/soumyajit4419/Portfolio/issues">Report Bug</a> &nbsp; &nbsp;
-    🔹
-    <a href="https://github.com/soumyajit4419/Portfolio/issues">Request Feature</a>
-</h3>
+## 👩‍💻 About
 
-## TL;DR
+Hi! I'm **Jenina Angelin**, an Artificial Intelligence and Data Science graduate
+and Data Engineer interested in building data-driven and intelligent systems.
 
-You can fork this repo to modify and make changes of your own. Please give me proper credit by linking back to [Soumyajit4419](https://github.com/soumyajit4419/Portfolio). Thanks!
+This portfolio showcases my professional experience, technical skills,
+projects, research, and achievements.
 
-## Built With
+## ✨ Features
 
-My personal portfolio <a href="https://soumyajit.vercel.app/" target="_blank">soumyajit.tech</a> which features some of my github projects as well as my resume and technical skills.<br/>
+- 🏠 Personal introduction and landing page
+- 👩‍💻 About Me
+- 💼 Professional Experience
+- 🚀 Projects
+- 📄 Resume
+- 🛠️ Technical Skills
+- 📱 Responsive design
+- ✨ Interactive UI and animations
+- 🐙 GitHub integration
 
-This project was built using these technologies.
+## 🛠️ Built With
 
 - React.js
-- Node.js
-- Express.js
+- JavaScript
+- React Bootstrap
 - CSS3
-- VsCode
+- React Router
+- React Icons
+- React Parallax Tilt
+- React Chrono
+- Typewriter Effect
 - Vercel
 
-## Features
+## 📂 Portfolio Sections
 
-**📖 Multi-Page Layout**
+### Home
+Introduction and overview of my professional profile.
 
-**🎨 Styled with React-Bootstrap and Css with easy to customize colors**
+### About
+My background, technical skills, tools, and technologies.
 
-**📱 Fully Responsive**
+### Experience
+My professional experience and internships.
 
-## Getting Started
+### Projects
+Selected projects covering areas such as:
 
-Clone down this repository. You will need `node.js` and `git` installed globally on your machine.
+- Data Science
+- Machine Learning
+- Artificial Intelligence
+- Data Engineering
+- Web Development
 
-## 🛠 Installation and Setup Instructions
+### Resume
+My current resume and professional profile.
 
-1. Installation: `npm install`
+## 🚀 Getting Started
 
-2. In the project directory, you can run: `npm start`
+### Prerequisites
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-The page will reload if you make edits.
+Make sure you have:
 
-## Usage Instructions
+- Node.js
+- npm
+- Git
 
-Open the project folder and Navigate to `/src/components/`. <br/>
-You will find all the components used and you can edit your information accordingly.
+### Installation
 
-### Show your support
+Clone the repository:
 
-Give a ⭐ if you like this website!
-
-<a href="https://www.buymeacoffee.com/soumyajit4419" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-violet.png" alt="Buy Me A Coffee" height= "60px" width= "217px" ></a>
+```bash
+git clone YOUR_REPOSITORY_URL
+cd portfolio
