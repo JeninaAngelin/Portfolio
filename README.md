@@ -1,8 +1,4 @@
-# Jenina Angelin — Personal Portfolio
-
-<p align="center">
-  <img src="./Images/readme-img.png" alt="Jenina Angelin Portfolio" />
-</p>
+# Jenina Angelin — Portfolio
 
 <p align="center">
   <b>AI & Data Science | Data Engineering | Machine Learning</b>
@@ -14,6 +10,10 @@
   <a href="https://www.linkedin.com/in/jenina-angelin/">LinkedIn</a>
   ·
   <a href="https://github.com/JeninaAngelin/Personal-Portfolio">GitHub</a>
+</p>
+
+<p align="center">
+  <img src="./Images/readme-img.png" alt="Jenina Angelin Portfolio" />
 </p>
 
 ---
