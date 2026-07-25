@@ -1,6 +1,5 @@
 import React from "react";
 import Card from "react-bootstrap/Card";
-import { ImPointRight } from "react-icons/im";
 
 function AboutCard() {
   return (
@@ -8,22 +7,43 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p>
-            Hello World! This is <span className="purple"> Jenina Angelin </span>
-            from <span className="purple">Chennai, India.</span>
+            Hello World! I'm{" "}
+            <span className="purple">Jenina Angelin</span>.
             <br />
-            I'm pursuing final year in <span className="purple">BTech in Artificial Intelligence and Data Science</span> <br/>at St. Joseph’s College of Engineering affiliated to
+            I'm a <span className="purple">Data Engineer</span> at{" "}
+            <a
+              href="https://zeb.co/"
+              target="_blank"
+              rel="noreferrer"
+              className="purple"
+              style={{ textDecoration: "none" }}
+            >
+              zeb
+            </a>
+            , Chennai, India.
             <br />
-            Anna University, Chennai, India. <br/>Currently, Data Engineer Intern at zeb performing ETL and Warehousing.
-            <br /><br/>
-            <span className="purple">Coding</span> and <span className="purple">Learning</span> are key activities in my routine.<br/> Other than these, I do
-		
-		<span className="purple"> Technical Writing, Research</span> and <br/><span className="purple">Building Projects</span>
+            I hold a Bachelor's degree in{" "}
+            <span className="purple">
+              Artificial Intelligence and Data Science
+            </span>
+            .
+            <br />
+            <br />
+            I work with{" "}
+            <span className="purple">
+              data engineering, analytics, and intelligent systems
+            </span>
+            , with a focus on turning complex data into reliable and
+            meaningful solutions.
+            <br />
+            <br />
+            Beyond engineering, I enjoy{" "}
+            <span className="purple">
+              technical writing, research, and building projects
+            </span>{" "}
+            that allow me to explore emerging technologies and solve
+            real-world problems.
           </p>
-          <br/>
-          <p style={{ color: "rgb(155 126 172)" }}>
-            "Everyday Goal: Become a better me!"
-          </p>
-          <footer className="blockquote-footer">Jenina Angelin</footer>
         </blockquote>
       </Card.Body>
     </Card>
@@ -31,4 +51,3 @@ function AboutCard() {
 }
 
 export default AboutCard;
-
