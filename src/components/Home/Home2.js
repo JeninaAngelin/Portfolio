@@ -3,7 +3,7 @@ import { Container, Row, Col } from "react-bootstrap";
 import myImg from "../../Assets/woman.svg";
 import Tilt from "react-parallax-tilt";
 import { AiFillGithub, AiOutlineTwitter } from "react-icons/ai";
-import { FaLinkedinIn } from "react-icons/fa";
+import { FaLinkedinIn, FaMediumM } from "react-icons/fa";
 
 function Home2() {
   return (
@@ -46,6 +46,7 @@ function Home2() {
                   <FaLinkedinIn />
                 </a>
               </li>
+              {/* Medium */} <li className="social-icons"> <a href="https://medium.com/@angelicajeni7" target="_blank" rel="noreferrer" className="icon-colour home-social-icons" aria-label="Medium" > <FaMediumM /> </a> </li>
             </ul>
           </Col>
         </Row>
