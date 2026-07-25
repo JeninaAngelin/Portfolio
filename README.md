@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="YOUR_LIVE_WEBSITE_URL">🌐 Live Portfolio</a>
+  <a href="https://jeninaangelind.vercel.app/">🌐 Live Portfolio</a>
   ·
-  <a href="YOUR_LINKEDIN_URL">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/jenina-angelin/">LinkedIn</a>
   ·
-  <a href="YOUR_GITHUB_URL">GitHub</a>
+  <a href="https://github.com/JeninaAngelin/Personal-Portfolio">GitHub</a>
 </p>
 
 ---
