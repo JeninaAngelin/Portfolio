@@ -4,11 +4,13 @@ import ProjectCard from "./ProjectCards";
 import Particle from "../Particle";
 import leaf from "../../Assets/Projects/leaf.png";
 import health from "../../Assets/Projects/health.png";
-import editor from "../../Assets/Projects/codeEditor.png";
-import chatify from "../../Assets/Projects/chatify.png";
-import cvimage from "../../Assets/Projects/cvimage.jpg";
-import cricket from "../../Assets/Projects/cricket.png";
+import cvimage from "../../Assets/Projects/cvimage.png";
 import lulcpic from "../../Assets/Projects/lulcpic.png";
+import wc_pred from "../../Assets/Projects/wc_pred.png";
+import ui_path_bot from "../../Assets/Projects/ui_path_bot.png";
+import pbi_resume from "../../Assets/Projects/pbi_resume.png";
+import network_topo from "../../Assets/Projects/network_topo.jpg";
+import ir_result from "../../Assets/Projects/ir_result.jpg";
 
 function Projects() {
   return (
@@ -24,7 +26,17 @@ function Projects() {
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
 	<Col md={4} className="project-card">
             <ProjectCard
-              imgPath={chatify}
+              imgPath={pbi_resume}
+              isBlog={false}
+              title="My Data Story in PowerBI"
+              description="A personal portfolio project showcasing data visualization and analytics using Microsoft Power BI. This project demonstrates skills in data storytelling, interactive dashboard creation, and business intelligence."
+              ghLink="https://community.fabric.microsoft.com/t5/Contests-Gallery/My-Data-Story-in-PowerBI/td-p/4885971"
+            />
+          </Col>
+
+	<Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={ir_result}
               isBlog={false}
               title="Case Study on AI Sustainbility"
               description= "Detect Carbon emissions using python libraries in various stages of AI Product Lifecycle. This Legal Information Retrieval System is taken as a usecase and its Energy Emissions are captured. This project was presented at the 15th ICEEE 2024 Online International Annual Conference, held on November 21st and 22nd, 2024, at Obuda University, Budapest, Hungary."
@@ -35,7 +47,7 @@ function Projects() {
 
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={editor}
+              imgPath={ui_path_bot}
               isBlog={false}
               title="EMI Reminder System"
               description="An automated tool designed to assist users in managing their Equated Monthly Installments (EMIs) effectively. By leveraging UiPath's automation capabilities, this system sends timely reminders via email to ensure users never miss a payment deadline."
@@ -77,7 +89,7 @@ function Projects() {
 
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={editor}
+              imgPath={network_topo}
               isBlog={false}
               title="Network Topology Analysis of College Lab Block"
               description= "Conducted an in-depth analysis of the network topology for the college lab block using Packet Tracer."
@@ -88,7 +100,7 @@ function Projects() {
 
 	<Col md={4} className="project-card">
             <ProjectCard
-              imgPath={cricket}
+              imgPath={wc_pred}
               isBlog={false}
               title="ICC WC Prediction 2023"
               description="This project won the Data Analytics Challenge of IIM, Vizag 2024. The ICC Cricket World Cup Prediction 2023 is an analytical model designed to forecast the outcomes of matches and predict the overall winner of the ICC Cricket World Cup tournament held in 2023. "
