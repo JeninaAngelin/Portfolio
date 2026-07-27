@@ -7,16 +7,13 @@ import {
 } from "react-icons/di";
 import {
   SiMicrosoftazure,
-  SiFlask,
   SiDjango,
   SiC,
-  SiPytorch, SiAmazonaws,
-  SiDocker,  SiApachespark, SiTensorflow, SiPowerbi ,
+  SiPytorch, SiAmazonaws, SiApachespark, SiTensorflow, SiPowerbi ,
 } from "react-icons/si";
 import { FaBrain } from "react-icons/fa";
 import "./about.css";
-import { DiMongodb } from "react-icons/di";
-import { SiPostgresql, SiMicrosoftsqlserver } from "react-icons/si";
+import {SiMicrosoftsqlserver } from "react-icons/si";
 
 function Techstack() {
   return (
