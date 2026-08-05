@@ -187,6 +187,41 @@ Environment variables:
 
 - Use `.env.example` (added) to document environment variables expected for local development. Do not commit a real `.env` with secrets.
 
-If you want, I can:
-- Add a short GitHub Actions workflow that runs `npm ci` and `npm test` on PRs, and/or enable Dependabot config for dependency updates.
-- Add an npm script that runs `npx npm-check-updates -u && npm install` behind a name like `npm run upgrade-deps` (note: this requires devs to have ncu available or use npx).
+## Deployment
+
+This repo includes a manual GitHub Actions workflow at `.github/workflows/deploy.yml`.
+
+- The workflow is triggered only manually via `workflow_dispatch`.
+- It deploys to Vercel by sending a POST request to the URL stored in the secret `VERCEL_DEPLOY_HOOK`.
+- This is useful when you want to control deployments from `main` only.
+
+To deploy from GitHub Actions:
+
+1. Push your changes to `main` or open a PR if you want review first.
+2. In GitHub, go to the `Actions` tab and choose `Manual Deploy to Vercel`.
+3. Click `Run workflow` and select the branch to deploy.
+
+To deploy directly from Vercel instead:
+
+- In Vercel project settings, set the production branch to `main`.
+- Disable automatic preview deployments for other branches if you do not want branch previews.
+- Use `vercel --prod` or the Vercel dashboard to trigger production deployments manually.
+
+Recommended Vercel settings for manual control:
+
+- Production branch: `main`
+- Disable automatic preview deployments for feature branches
+- Disable automatic production deployment if you want all production releases to be manual
+
+## Notes on Vercel preview deployments
+
+Vercel may still create preview deployments for feature branches if GitHub integration is enabled and preview deployments are turned on. That is expected behavior.
+
+If you want only the main production deployment to be active:
+
+- Keep the `main` production branch configured in Vercel.
+- Turn off preview deployments for branches you do not want deployed automatically.
+- Delete or keep feature branches as needed; closing a PR does not automatically remove the branch or its existing preview deployments.
+
+If you want, I can also help add a second workflow that runs `npm ci` and `npm test` on every PR before manual deployment.
+
