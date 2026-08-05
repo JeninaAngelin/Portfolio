@@ -161,7 +161,6 @@ button:focus {
 .navbar-toggler span:nth-child(1),
 .navbar-toggler span:nth-child(3) {
   transition: transform 0.35s ease-in-out !important;
-  transition: transform 0.35s ease-in-out !important;
 }
 
 .navbar-toggler:not(.collapsed) span:nth-child(1) {
@@ -784,3 +783,34 @@ button:focus {
 .fork-btn-inner::after {
   display: none !important;
 }
+
+/* Scroll button (used by ScrollButton component) */
+#scroll-btn {
+position: fixed;
+right: 18px;
+bottom: 18px;
+width: 52px;
+height: 52px;
+border-radius: 50%;
+border: 2px solid var(--imp-text-color);
+background: transparent;
+color: var(--imp-text-color);
+display: flex;
+align-items: center;
+justify-content: center;
+cursor: pointer;
+z-index: 9999;
+transition: background-color 0.25s ease, color 0.25s ease, transform 0.15s ease;
+}
+
+#scroll-btn.scroll-top {
+background: var(--imp-text-color);
+color: #fff;
+transform: translateY(-3px);
+}
+
+#scroll-text {
+font-size: 0.75rem;
+display: none; /* text hidden by default; kept for accessibility */
+}
+

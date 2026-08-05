@@ -11,8 +11,10 @@ function Home() {
   const handleScrollToBottom = () => {
     window.scrollTo({
       top: document.documentElement.scrollHeight,
-      behavior: 'smooth'
-    })}
+      behavior: 'smooth',
+    });
+  };
+
   return (
     <section>
       <Container fluid className="home-section" id="home">
