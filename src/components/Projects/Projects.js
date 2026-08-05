@@ -38,7 +38,7 @@ function Projects() {
             <ProjectCard
               imgPath={ir_result}
               isBlog={false}
-              title="Case Study on AI Sustainbility"
+              title="Case Study on AI Sustainability"
               description= "Detect Carbon emissions using python libraries in various stages of AI Product Lifecycle. This Legal Information Retrieval System is taken as a usecase and its Energy Emissions are captured. This project was presented at the 15th ICEEE 2024 Online International Annual Conference, held on November 21st and 22nd, 2024, at Obuda University, Budapest, Hungary."
               ghLink= "https://github.com/JeninaAngelin/Case-Study-on-AI-Sustainbility"
               // demoLink="https://plant49-ai.herokuapp.com/"
