@@ -6,7 +6,7 @@ import { Chrono } from "react-chrono";
 const experienceItems = [
   {
     title: "September 2024 - Present",
-    cardTitle: "Data Engineer Intern",
+    cardTitle: "Data Engineer",
     cardSubtitle: "zeb",
     cardDetailedText:
       "Currently working as a Data Engineer Intern at ZEB, contributing to data pipelines and architecture optimization. I am involved in developing robust data processing workflows and ensuring smooth data integration from various sources to enhance the overall data management system. My responsibilities include ensuring data quality, assisting with large-scale data manipulation tasks, and collaborating with cross-functional teams to deliver actionable data-driven insights for business strategies.",
